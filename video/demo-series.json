@@ -1,0 +1,159 @@
+{
+  "format": "fearless-draft-board",
+  "version": 1,
+  "exportedAt": "2026-12-19T00:00:00.000Z",
+  "state": {
+    "blueName": "Blue Team",
+    "redName": "Red Team",
+    "currentGame": 1,
+    "games": [
+      {
+        "actions": [
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Yasuo"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Yone"
+          },
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Zed"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Katarina"
+          },
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Akali"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Fizz"
+          },
+          {
+            "side": "blue",
+            "kind": "pick",
+            "champion": "Aatrox"
+          },
+          {
+            "side": "red",
+            "kind": "pick",
+            "champion": "Lee Sin"
+          },
+          {
+            "side": "red",
+            "kind": "pick",
+            "champion": "Ahri"
+          },
+          {
+            "side": "blue",
+            "kind": "pick",
+            "champion": "Ashe"
+          },
+          {
+            "side": "blue",
+            "kind": "pick",
+            "champion": "Braum"
+          },
+          {
+            "side": "red",
+            "kind": "pick",
+            "champion": "Jinx"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Orianna"
+          },
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Azir"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Renekton"
+          },
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Sejuani"
+          },
+          {
+            "side": "red",
+            "kind": "pick",
+            "champion": "Nautilus"
+          },
+          {
+            "side": "blue",
+            "kind": "pick",
+            "champion": "Vi"
+          },
+          {
+            "side": "blue",
+            "kind": "pick",
+            "champion": "Sylas"
+          },
+          {
+            "side": "red",
+            "kind": "pick",
+            "champion": "K'Sante"
+          }
+        ]
+      },
+      {
+        "actions": [
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Corki"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Taliyah"
+          },
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Rumble"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Kalista"
+          },
+          {
+            "side": "blue",
+            "kind": "ban",
+            "champion": "Varus"
+          },
+          {
+            "side": "red",
+            "kind": "ban",
+            "champion": "Rakan"
+          }
+        ]
+      },
+      {
+        "actions": []
+      },
+      {
+        "actions": []
+      },
+      {
+        "actions": []
+      }
+    ]
+  }
+}

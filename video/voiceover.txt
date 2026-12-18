@@ -1,0 +1,13 @@
+Fearless Draft turns every series into a resource puzzle. One missed lock can break a whole draft plan. This is Fearless Draft Board.
+
+The board enforces the full pro draft order — six bans, six picks, four bans, four picks — and always shows whose move it is.
+
+Recommendations explain themselves: fills an open role, adds frontline, adds magic damage. Scores are clearly labelled sample values.
+
+Finish game one, switch to game two — and all ten picked champions are automatically Fearless-locked for both teams.
+
+Locked champions are badged and cannot be picked again. Search and role filters keep the remaining pool one glance away.
+
+The locked pool and draft summary stay in sync, and the whole series exports as JSON to share with coaching staff.
+
+Zero install, zero dependencies, phone-friendly. Fearless Draft Board — draft sharper, never break a lock.

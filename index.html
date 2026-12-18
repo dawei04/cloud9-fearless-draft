@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fearless Draft Board — browser-based League of Legends Fearless Draft series manager. Sample data only.">
+<title>Fearless Draft Board — LoL Draft Management</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>Fearless Draft Board</h1>
+    <p class="sub">League of Legends draft management for Fearless series. Sample data only — not live stats.</p>
+  </div>
+  <div class="actions">
+    <button id="undoBtn" type="button">Undo</button>
+    <button id="resetGameBtn" type="button">Reset game</button>
+    <button id="resetSeriesBtn" type="button">Reset series</button>
+    <button id="exportBtn" type="button">Export JSON</button>
+    <label class="importLabel">Import<input id="importFile" type="file" accept="application/json" hidden></label>
+  </div>
+</header>
+
+<section class="seriesBar" aria-label="Series">
+  <div class="games" id="gameTabs" role="tablist"></div>
+  <div class="seriesMeta" id="seriesMeta"></div>
+</section>
+
+<main class="layout">
+  <section class="team blue" aria-label="Blue side">
+    <h2><span class="dot blueDot"></span><input id="blueName" maxlength="24" value="Blue Team" aria-label="Blue team name"></h2>
+    <div class="slots" id="blueSlots"></div>
+    <h3>Bans</h3>
+    <div class="bans" id="blueBans"></div>
+  </section>
+
+  <section class="center">
+    <div class="phaseCard">
+      <div class="phaseLabel" id="phaseLabel">Ban phase</div>
+      <div class="turnLabel" id="turnLabel" aria-live="polite">Blue bans</div>
+      <div class="progress" id="progressBar" role="progressbar" aria-label="Draft progress" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0"><div id="progressFill"></div></div>
+      <p class="hint" id="phaseHint">Pick a champion below. Fearless-locked champions from earlier games cannot be picked again.</p>
+    </div>
+
+    <div class="filters">
+      <input id="search" type="search" placeholder="Search champion…" aria-label="Search champion">
+      <select id="roleFilter" aria-label="Filter by role">
+        <option value="">All roles</option>
+        <option>Top</option><option>Jungle</option><option>Mid</option><option>ADC</option><option>Support</option>
+      </select>
+      <label class="check"><input type="checkbox" id="hideLocked"> Hide locked</label>
+    </div>
+
+    <div class="pool" id="pool" aria-label="Champion pool"></div>
+
+    <section class="panel">
+      <h3>Recommendations <span class="tag">sample model</span></h3>
+      <div id="recommendations" class="recs"></div>
+      <p class="fine">Scores are illustrative sample values for demo purposes, not real match data.</p>
+    </section>
+  </section>
+
+  <section class="team red" aria-label="Red side">
+    <h2><span class="dot redDot"></span><input id="redName" maxlength="24" value="Red Team" aria-label="Red team name"></h2>
+    <div class="slots" id="redSlots"></div>
+    <h3>Bans</h3>
+    <div class="bans" id="redBans"></div>
+  </section>
+</main>
+
+<section class="bottomGrid">
+  <div class="panel">
+    <h3>Fearless locked pool</h3>
+    <div id="lockedList" class="chips"></div>
+    <p class="fine">Every champion picked in an earlier game of this series is locked for both teams.</p>
+  </div>
+  <div class="panel">
+    <h3>Draft summary</h3>
+    <div id="summary"></div>
+  </div>
+  <div class="panel">
+    <h3>How it works</h3>
+    <ol class="how">
+      <li>Follow the turn banner: 6 bans, 6 picks, 4 bans, 4 picks.</li>
+      <li>Finish a game, then switch to the next tab — picks become Fearless-locked.</li>
+      <li>Export the series as JSON to share with coaching staff.</li>
+    </ol>
+  </div>
+</section>
+
+<footer>Fearless Draft Board · Fan-made coaching tool · Not affiliated with Riot Games or Cloud9 · Sample data</footer>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

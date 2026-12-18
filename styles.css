@@ -1,0 +1,88 @@
+:root{
+  --bg:#f4f7fb; --card:#ffffff; --ink:#17233b; --muted:#64748f; --line:#dde6f2;
+  --blue:#2563eb; --blueSoft:#e3edff; --red:#e11d48; --redSoft:#ffe4ea;
+  --accent:#0ea5a4; --warn:#b45309; --radius:16px;
+  --shadow:0 8px 24px rgba(23,35,59,.07);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.topbar{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 24px 8px;max-width:1440px;margin:auto}
+h1{margin:0;font-size:28px;letter-spacing:-.02em}
+.sub{margin:4px 0 0;color:var(--muted)}
+.actions{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+button,.importLabel{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 14px;font-size:14px;cursor:pointer}
+button:hover,.importLabel:hover{border-color:var(--accent)}
+.seriesBar{max-width:1440px;margin:8px auto;padding:0 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.games{display:flex;gap:8px;flex-wrap:wrap}
+.gameTab{font-weight:600}
+.gameTab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seriesMeta{color:var(--muted);font-size:14px}
+.layout{max-width:1440px;margin:auto;padding:8px 24px;display:grid;grid-template-columns:280px 1fr 280px;gap:16px;align-items:start}
+.team,.panel,.phaseCard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+.team h2{margin:0 0 12px;font-size:18px;display:flex;align-items:center;gap:8px}
+.team h2 input{border:none;font:inherit;font-weight:700;width:100%;background:transparent;color:var(--ink)}
+.team h3,.panel h3{margin:16px 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.panel h3{margin-top:0}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.blueDot{background:var(--blue)} .redDot{background:var(--red)}
+.slot{border:1.5px dashed var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;min-height:46px;align-items:center}
+.slot.filled{border-style:solid}
+.blue .slot.filled{background:var(--blueSoft);border-color:#bcd2ff}
+.red .slot.filled{background:var(--redSoft);border-color:#ffc2d1}
+.slot .role{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.bans{display:flex;flex-wrap:wrap;gap:6px;min-height:32px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:13px;background:#f8fafc}
+.chip.banned{text-decoration:line-through;color:var(--muted)}
+.chip.locked{background:#fff7ed;border-color:#fed7aa;color:var(--warn)}
+.center{display:flex;flex-direction:column;gap:14px;min-width:0}
+.phaseCard{text-align:center}
+.phaseLabel{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+.turnLabel{font-size:26px;font-weight:800;margin:4px 0}
+.progress{height:8px;background:#e8eef7;border-radius:999px;overflow:hidden;margin:10px 0}
+#progressFill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--accent));transition:width .25s}
+.hint{color:var(--muted);margin:0;font-size:14px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters input[type=search],.filters select{border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;background:#fff;color:var(--ink)}
+.filters input[type=search]{flex:1;min-width:160px}
+.check{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:14px}
+.pool{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px}
+.champ{border:1px solid var(--line);background:#fff;border-radius:14px;padding:12px;text-align:left;cursor:pointer;box-shadow:0 2px 8px rgba(23,35,59,.04)}
+.champ:hover:not(:disabled){border-color:var(--accent);transform:translateY(-1px)}
+.champ:disabled{opacity:.45;cursor:not-allowed}
+.champ .name{font-weight:700;font-size:15px}
+.champ .meta{color:var(--muted);font-size:12px;margin-top:3px;line-height:1.5}
+.champ .badge{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;background:#eef2ff;color:#3730a3}
+.champ .badge.lock{background:#fff7ed;color:var(--warn)}
+.champ .badge.used{background:#f1f5f9;color:var(--muted)}
+.recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.rec{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfdff}
+.rec b{font-size:15px}
+.rec .score{float:right;font-weight:800;color:var(--accent)}
+.rec p{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.5}
+.tag{font-size:11px;background:#ecfeff;color:#155e75;border-radius:999px;padding:2px 8px;text-transform:none;letter-spacing:0}
+.fine{color:var(--muted);font-size:12px}
+.bottomGrid{max-width:1440px;margin:16px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.how{margin:0;padding-left:20px;color:var(--muted);line-height:1.7;font-size:14px}
+#summary{font-size:14px;line-height:1.7;color:var(--muted)}
+#summary b{color:var(--ink)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.team{order:2}.center{order:1}}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,.importLabel:focus-within,input:focus-visible,select:focus-visible{outline:3px solid #99f6e4;outline-offset:2px}
+.team h2 input{min-width:0}
+@media(max-width:640px){
+  .topbar,.seriesBar,.layout,.bottomGrid{padding-left:14px;padding-right:14px}
+  .topbar{padding-top:14px}
+  h1{font-size:22px}
+  .sub{font-size:13px}
+  .actions button,.importLabel{padding:8px 11px;font-size:13px;min-height:40px}
+  .gameTab{min-height:40px}
+  .layout{gap:12px}
+  .team,.panel,.phaseCard{padding:13px}
+  .turnLabel{font-size:21px}
+  .pool{grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:8px}
+  .champ{padding:10px;min-height:44px}
+  .filters input[type=search]{min-width:0}
+  .bottomGrid{gap:12px}
+}
